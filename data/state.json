@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17 17:58:18",
+  "updated_at": "2026-12-17 18:27:16",
   "funds": {
     "017641": {
-      "status": "限大额",
-      "limit_num": 10.0,
-      "limit_raw": "10.00元",
+      "status": "暂停申购",
+      "limit_num": 0.0,
+      "limit_raw": "0元",
       "name": "摩根标普500指数(QDII) 人民币A"
     },
     "019305": {
-      "status": "限大额",
-      "limit_num": 10.0,
+      "status": "暂停申购",
+      "limit_num": 0.0,
       "limit_raw": "10.00元",
       "name": "摩根标普500指数(QDII) 人民币C"
     },
